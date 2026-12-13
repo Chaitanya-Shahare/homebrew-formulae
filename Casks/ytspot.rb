@@ -1,6 +1,6 @@
 cask "ytspot" do
-  version "0.18.1"
-  sha256 "a4d4ddaa89c567b2abe457cfc0dcde7ac79d273f1ba9ecf1b3d3d03f9305fb0f"
+  version "0.18.2"
+  sha256 "602be21452a060fce9cd00fe842185febcae837ccf841546ff7401f2f6768c29"
 
   url "https://github.com/Chaitanya-Shahare/ytspot/releases/download/v#{version}/ytspot-mac-arm64.zip"
   name "ytspot"
