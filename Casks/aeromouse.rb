@@ -1,6 +1,6 @@
 cask "aeromouse" do
-  version "0.1.0"
-  sha256 "cfb4700f22d9c4927cd7dcbd2507bc3f0c5eae4dee0488d9e33b31267ae324f6"
+  version "0.2.0"
+  sha256 "93f830a37bc2088dd4e805ad8a8d818aa55a742106c5348163486ab91e530347"
 
   url "https://github.com/Chaitanya-Shahare/aeromouse/releases/download/v#{version}/AeroMouse-#{version}.zip"
   name "AeroMouse"
